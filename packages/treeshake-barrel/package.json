@@ -1,0 +1,14 @@
+{
+  "name": "@treeshake/barrel",
+  "version": "0.0.0",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.mjs",
+  "module": "./dist/index.mjs",
+  "exports": {
+    ".": "./dist/index.mjs"
+  },
+  "scripts": {
+    "build": "mkdir -p dist && cp dist/index.js dist/index.mjs && cp dist/used.js dist/used.mjs && cp dist/unused.js dist/unused.mjs"
+  }
+}

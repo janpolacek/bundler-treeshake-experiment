@@ -1,0 +1,13 @@
+{
+  "name": "@treeshake/multi",
+  "version": "0.0.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./used": "./dist/used.mjs",
+    "./unused": "./dist/unused.mjs"
+  },
+  "scripts": {
+    "build": "mkdir -p dist && cp dist/used.js dist/used.mjs && cp dist/unused.js dist/unused.mjs"
+  }
+}

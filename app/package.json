@@ -1,0 +1,30 @@
+{
+  "name": "app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:webpack:static": "webpack --config webpack.static.js",
+    "build:webpack:dynamic": "webpack --config webpack.dynamic.js",
+    "build:webpack:mixed": "webpack --config webpack.mixed.js",
+    "build:rollup:static": "vite build --config vite.rollup.static.js",
+    "build:rollup:dynamic": "vite build --config vite.rollup.dynamic.js",
+    "build:rollup:mixed": "vite build --config vite.rollup.mixed.js",
+    "build:rolldown:static": "npx rolldown-vite build --config vite.rolldown.static.js",
+    "build:rolldown:dynamic": "npx rolldown-vite build --config vite.rolldown.dynamic.js",
+    "build:rolldown:mixed": "npx rolldown-vite build --config vite.rolldown.mixed.js",
+    "build:all": "npm run build:webpack:static && npm run build:webpack:dynamic && npm run build:webpack:mixed && npm run build:rollup:static && npm run build:rollup:dynamic && npm run build:rollup:mixed && npm run build:rolldown:static && npm run build:rolldown:dynamic && npm run build:rolldown:mixed"
+  },
+  "dependencies": {
+    "@treeshake/barrel": "*",
+    "@treeshake/consumer": "*",
+    "@treeshake/multi": "*",
+    "@treeshake/single": "*"
+  },
+  "devDependencies": {
+    "rolldown-vite": "*",
+    "vite": "*",
+    "webpack": "*",
+    "webpack-cli": "*"
+  }
+}
